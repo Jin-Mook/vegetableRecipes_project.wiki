@@ -1,1 +1,3 @@
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FsZVmbrwxm10F5J3Mge2oIq%2F%25EC%259D%25B4%25EB%25AF%25B8%25EC%25A7%2580-8%25ED%258C%2580%3Fnode-id%3D0%253A1" allowfullscreen></iframe>
+![스크린샷_2022-02-15_오전_11.02.01](uploads/2ec553a61412db23d1c13f06ee145da1/스크린샷_2022-02-15_오전_11.02.01.png)
+
+[피그마 링크](https://www.figma.com/file/sZVmbrwxm10F5J3Mge2oIq/%EC%9D%B4%EB%AF%B8%EC%A7%80-8%ED%8C%80?node-id=0%3A1)
